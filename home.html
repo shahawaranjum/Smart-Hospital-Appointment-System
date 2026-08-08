@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthBridge Hospital</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+    <div class="logo">
+        <i class="fa-solid fa-heart-pulse"></i> HealthBridge
+    </div>
+
+    <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/appointment">Appointment</a></li>
+        <li><a href="/doctors">Doctors</a></li>
+    
+    </ul>
+
+</nav>
+
+<section class="hero">
+
+<div class="overlay"></div>
+
+<div class="hero-content">
+
+    <h1>Your Health <br> Our Priority</h1>
+
+    <p>
+        Smart Hospital Appointment Booking System
+        that helps patients book appointments with
+        trusted doctors quickly and easily.
+    </p>
+
+   
+
+</section>
+
+<section class="features">
+
+<h2>Why Choose Us?</h2>
+
+<div class="feature-container">
+
+<div class="card">
+
+<i class="fa-solid fa-user-doctor"></i>
+
+<h3>Expert Doctors</h3>
+
+<p>
+Highly experienced specialists from
+multiple departments.
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-calendar-check"></i>
+
+<h3>Easy Appointment</h3>
+
+<p>
+Book appointments online
+within seconds.
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-truck-medical"></i>
+
+<h3>24/7 Emergency</h3>
+
+<p>
+Emergency services available
+round the clock.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="stats">
+
+<div class="stat-box">
+
+<h1>150+</h1>
+
+<p>Doctors</p>
+
+</div>
+
+<div class="stat-box">
+
+<h1>50K+</h1>
+
+<p>Patients</p>
+
+</div>
+
+<div class="stat-box">
+
+<h1>20+</h1>
+
+<p>Departments</p>
+
+</div>
+
+<div class="stat-box">
+
+<h1>24/7</h1>
+
+<p>Emergency</p>
+
+</div>
+
+</section>
+
+<section class="doctors">
+
+<h2>Our Specialists</h2>
+
+<div class="doctor-container">
+
+<div class="doctor-card">
+
+<img src="{{ url_for('static', filename='images/doctor1.jpg') }}">
+
+<h3>Dr. Sarah Khan</h3>
+
+<p>Cardiologist</p>
+
+<a href="/appointment">Book Now</a>
+
+</div>
+
+<div class="doctor-card">
+
+<img src="{{ url_for('static', filename='images/doctor2.jpg') }}">
+
+<h3>Dr. Rahul Sharma</h3>
+
+<p>Neurologist</p>
+
+<a href="/appointment">Book Now</a>
+
+</div>
+
+<div class="doctor-card">
+
+<img src="{{ url_for('static', filename='images/doctor3.jpg') }}">
+
+<h3>Dr. Priya Reddy</h3>
+
+<p>Dermatologist</p>
+
+<a href="/appointment">Book Now</a>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>HealthBridge Hospital</h2>
+
+<p>
+Smart Hospital Appointment Booking System
+</p>
+
+<p>
+© 2026 All Rights Reserved
+</p>
+
+</footer>
+
+</body>
+</html>

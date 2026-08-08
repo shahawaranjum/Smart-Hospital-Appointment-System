@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Payment</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Poppins', Arial, sans-serif;
+        }
+
+
+        body{
+            background:#f5f9ff;
+        }
+
+
+        .navbar{
+
+            width:100%;
+            padding:20px 8%;
+
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+
+            background:#0d6efd;
+
+        }
+
+
+        .logo{
+
+            color:white;
+            font-size:28px;
+            font-weight:700;
+
+        }
+
+
+        .navbar ul{
+
+            display:flex;
+            list-style:none;
+            gap:30px;
+
+        }
+
+
+        .navbar ul li a{
+
+            color:white;
+            text-decoration:none;
+
+        }
+
+
+
+        .payment-box{
+
+            width:400px;
+            max-width:90%;
+
+            margin:80px auto;
+
+            background:white;
+
+            padding:35px;
+
+            border-radius:20px;
+
+            box-shadow:0 15px 35px rgba(0,0,0,0.1);
+
+            text-align:center;
+
+        }
+
+
+        h1{
+
+            color:#0d6efd;
+            margin-bottom:25px;
+
+        }
+
+
+        .details{
+
+            text-align:left;
+
+            background:#f5f9ff;
+
+            padding:20px;
+
+            border-radius:15px;
+
+            margin-bottom:25px;
+
+        }
+
+
+        label{
+
+            display:block;
+
+            text-align:left;
+
+            margin-top:15px;
+
+            font-weight:600;
+
+        }
+
+
+        select{
+
+            width:100%;
+
+            padding:12px;
+
+            margin-top:8px;
+
+            border-radius:10px;
+
+            border:1px solid #ccc;
+
+        }
+
+
+        button{
+
+            width:100%;
+
+            margin-top:25px;
+
+            padding:14px;
+
+            background:#0d6efd;
+
+            color:white;
+
+            border:none;
+
+            border-radius:30px;
+
+            font-size:16px;
+
+            cursor:pointer;
+
+        }
+
+
+        button:hover{
+
+            background:#004fc5;
+
+        }
+
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<nav class="navbar">
+
+    <div class="logo">
+        🏥 HealthBridge
+    </div>
+
+
+    <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/doctors">Doctors</a></li>
+        <li><a href="/appointment">Appointment</a></li>
+    </ul>
+
+</nav>
+
+
+
+<div class="payment-box">
+
+
+<h1>Payment</h1>
+
+
+<div class="details">
+
+<p><b>Hospital:</b> HealthBridge</p>
+
+<p><b>Consultation Fee:</b> ₹500</p>
+
+<p><b>Status:</b> Pending</p>
+
+</div>
+
+
+
+<label>Select Payment Method</label>
+
+
+<select>
+
+<option>UPI</option>
+<option>Credit Card</option>
+<option>Debit Card</option>
+<option>Net Banking</option>
+
+</select>
+
+
+
+<button onclick="paymentSuccess()">
+
+Pay Now
+
+</button>
+
+
+</div>
+
+
+
+<script>
+
+function paymentSuccess(){
+
+alert("Payment Successful! Your Appointment is Confirmed.");
+
+}
+
+</script>
+
+
+</body>
+
+</html>

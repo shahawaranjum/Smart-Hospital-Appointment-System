@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Book Appointment</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Poppins', Arial, sans-serif;
+        }
+
+        body{
+            background:#f5f9ff;
+        }
+
+        .navbar{
+            position:fixed;
+            top:0;
+            left:0;
+            width:100%;
+            padding:20px 8%;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            background:#0d6efd;
+            z-index:1000;
+        }
+
+        .logo{
+            color:white;
+            font-size:28px;
+            font-weight:700;
+        }
+
+        .navbar ul{
+            display:flex;
+            list-style:none;
+            gap:30px;
+        }
+
+        .navbar ul li a{
+            color:white;
+            text-decoration:none;
+            font-size:17px;
+        }
+
+        h1{
+            text-align:center;
+            color:#0d6efd;
+            margin-top:120px;
+            margin-bottom:30px;
+        }
+
+        .appointment-form{
+
+            width:400px;
+            max-width:90%;
+            margin:auto;
+
+            background:white;
+
+            padding:35px;
+
+            border-radius:20px;
+
+            box-shadow:0 15px 35px rgba(0,0,0,0.1);
+        }
+
+
+        label{
+
+            display:block;
+            margin-top:15px;
+            font-weight:600;
+            color:#333;
+
+        }
+
+
+        input,select{
+
+            width:100%;
+            padding:12px;
+
+            margin-top:8px;
+
+            border-radius:10px;
+
+            border:1px solid #ccc;
+
+        }
+
+
+        button{
+
+            width:100%;
+
+            margin-top:25px;
+
+            padding:14px;
+
+            background:#0d6efd;
+
+            color:white;
+
+            border:none;
+
+            border-radius:30px;
+
+            font-size:16px;
+
+            cursor:pointer;
+
+        }
+
+
+        button:hover{
+
+            background:#004fc5;
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<nav class="navbar">
+
+    <div class="logo">
+        🏥 HealthBridge
+    </div>
+
+    <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/doctors">Doctors</a></li>
+        <li><a href="/appointment">Appointment</a></li>
+    </ul>
+
+</nav>
+
+
+
+<h1>Book Appointment</h1>
+
+
+<form class="appointment-form" action="/payment">
+
+
+<label>Patient Name</label>
+<input type="text" placeholder="Enter your name" required>
+
+
+<label>Phone Number</label>
+<input type="text" placeholder="Enter phone number" required>
+
+
+<label>Select Doctor</label>
+
+<select required>
+
+{% for doctor in doctors %}
+
+<option>
+{{ doctor.name }} - {{ doctor.specialization }}
+</option>
+
+{% endfor %}
+
+</select>
+
+
+<label>Select Date</label>
+<input type="date" required>
+<label>Select Appointment Time</label>
+
+<select required>
+
+    <option>09:00 AM - 10:00 AM</option>
+    <option>10:00 AM - 11:00 AM</option>
+    <option>11:00 AM - 12:00 PM</option>
+    <option>02:00 PM - 03:00 PM</option>
+    <option>03:00 PM - 04:00 PM</option>
+    <option>04:00 PM - 05:00 PM</option>
+    <option>05:00 PM - 06:00 PM</option>
+    <option>06:00 PM - 07:00 PM</option>
+    <option>07:00 PM - 08:00 PM</option>
+    <option>08:00 PM - 09:00 PM</option>
+    <option>09:00 PM - 10:00 PM</option>
+    
+
+</select>
+
+
+<button type="submit">
+Proceed To Payment
+</button>
+
+
+</form>
+
+
+</body>
+
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Doctors</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+
+<body>
+
+
+<nav class="navbar">
+
+<div class="logo">
+🏥 HealthBridge
+</div>
+
+
+<ul>
+<li><a href="/">Home</a></li>
+<li><a href="/doctors">Doctors</a></li>
+<li><a href="/appointment">Appointment</a></li>
+</ul>
+
+</nav>
+
+
+
+<section class="doctors">
+
+
+<h1 class="page-title">
+Our Doctors
+</h1>
+
+
+
+<div class="doctor-container">
+
+
+{% for doctor in doctors %}
+
+
+<div class="doctor-card">
+
+
+<img src="{{ url_for('static', filename='images/' + doctor.image) }}">
+
+
+<h3>
+{{doctor.name}}
+</h3>
+
+
+<p>
+{{doctor.specialization}}
+</p>
+
+
+<a href="/appointment">
+Book Appointment
+</a>
+
+
+</div>
+
+
+{% endfor %}
+
+
+</div>
+
+
+</section>
+
+
+</body>
+
+</html>
